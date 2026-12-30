@@ -1,0 +1,15 @@
+{
+  "rows": 50000,
+  "csvBytes": 3915981,
+  "parquetBytes": 195256,
+  "csvSize": "3.92 MB",
+  "parquetSize": "195.3 KB",
+  "csvQueryTimes": "first 142.0 ms / warm 119.4 ms",
+  "parquetQueryTimes": "first 25.8 ms / warm 10.9 ms",
+  "aggregateParity": "Exact match",
+  "engine": "DuckDB-WASM npm 1.32.0 (SELECT version() reported DuckDB v1.4.3)",
+  "browser": "Chromium 161.0.8219.4",
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36",
+  "ranAt": "2026-12-29T06:21:06.686Z",
+  "timingDefinition": "first scan, then immediate warm rerun in the same page session"
+}

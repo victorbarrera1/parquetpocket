@@ -1,0 +1,110 @@
+{
+  "browser": "Playwright Chromium",
+  "baseOrigin": "http://127.0.0.1:4173",
+  "externalRequests": [],
+  "requests": [
+    {
+      "url": "http://127.0.0.1:4173/",
+      "method": "GET",
+      "type": "document",
+      "origin": "http://127.0.0.1:4173",
+      "path": "/"
+    },
+    {
+      "url": "http://127.0.0.1:4173/@vite/client",
+      "method": "GET",
+      "type": "script",
+      "origin": "http://127.0.0.1:4173",
+      "path": "/@vite/client"
+    },
+    {
+      "url": "http://127.0.0.1:4173/src/main.js?t=1798525243574",
+      "method": "GET",
+      "type": "script",
+      "origin": "http://127.0.0.1:4173",
+      "path": "/src/main.js"
+    },
+    {
+      "url": "http://127.0.0.1:4173/node_modules/vite/dist/client/env.mjs",
+      "method": "GET",
+      "type": "script",
+      "origin": "http://127.0.0.1:4173",
+      "path": "/node_modules/vite/dist/client/env.mjs"
+    },
+    {
+      "url": "http://127.0.0.1:4173/node_modules/.vite/deps/@duckdb_duckdb-wasm.js?v=4377f31d",
+      "method": "GET",
+      "type": "script",
+      "origin": "http://127.0.0.1:4173",
+      "path": "/node_modules/.vite/deps/@duckdb_duckdb-wasm.js"
+    },
+    {
+      "url": "http://127.0.0.1:4173/node_modules/@duckdb/duckdb-wasm/dist/duckdb-eh.wasm?import&url",
+      "method": "GET",
+      "type": "script",
+      "origin": "http://127.0.0.1:4173",
+      "path": "/node_modules/@duckdb/duckdb-wasm/dist/duckdb-eh.wasm"
+    },
+    {
+      "url": "http://127.0.0.1:4173/node_modules/@duckdb/duckdb-wasm/dist/duckdb-browser-eh.worker.js?url",
+      "method": "GET",
+      "type": "script",
+      "origin": "http://127.0.0.1:4173",
+      "path": "/node_modules/@duckdb/duckdb-wasm/dist/duckdb-browser-eh.worker.js"
+    },
+    {
+      "url": "http://127.0.0.1:4173/src/style.css",
+      "method": "GET",
+      "type": "script",
+      "origin": "http://127.0.0.1:4173",
+      "path": "/src/style.css"
+    },
+    {
+      "url": "http://127.0.0.1:4173/node_modules/@duckdb/duckdb-wasm/dist/duckdb-browser-eh.worker.js",
+      "method": "GET",
+      "type": "script",
+      "origin": "http://127.0.0.1:4173",
+      "path": "/node_modules/@duckdb/duckdb-wasm/dist/duckdb-browser-eh.worker.js"
+    },
+    {
+      "url": "http://127.0.0.1:4173/node_modules/@duckdb/duckdb-wasm/dist/duckdb-eh.wasm",
+      "method": "GET",
+      "type": "fetch",
+      "origin": "http://127.0.0.1:4173",
+      "path": "/node_modules/@duckdb/duckdb-wasm/dist/duckdb-eh.wasm"
+    },
+    {
+      "url": "http://127.0.0.1:4173/ext/v1.4.3/wasm_eh/parquet.duckdb_extension.wasm",
+      "method": "GET",
+      "type": "xhr",
+      "origin": "http://127.0.0.1:4173",
+      "path": "/ext/v1.4.3/wasm_eh/parquet.duckdb_extension.wasm"
+    },
+    {
+      "url": "http://127.0.0.1:4173/data/demo-50k.csv",
+      "method": "GET",
+      "type": "fetch",
+      "origin": "http://127.0.0.1:4173",
+      "path": "/data/demo-50k.csv"
+    },
+    {
+      "url": "http://127.0.0.1:4173/data/demo-50k.parquet",
+      "method": "GET",
+      "type": "fetch",
+      "origin": "http://127.0.0.1:4173",
+      "path": "/data/demo-50k.parquet"
+    }
+  ],
+  "datasetRequests": [
+    {
+      "url": "http://127.0.0.1:4173/data/demo-50k.csv",
+      "method": "GET",
+      "type": "fetch"
+    },
+    {
+      "url": "http://127.0.0.1:4173/data/demo-50k.parquet",
+      "method": "GET",
+      "type": "fetch"
+    }
+  ]
+}

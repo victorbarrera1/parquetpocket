@@ -1,0 +1,11 @@
+ParquetPocket fictional demo dataset: CC0 1.0 Universal (CC0 1.0)
+
+The demo CSV and Parquet files are deterministically generated fictional data.
+They contain no records about real people or organizations. The generator and
+its output are dedicated to the public domain under CC0 1.0. You may copy,
+modify, distribute, and use the data, including for commercial purposes,
+without asking permission. See https://creativecommons.org/publicdomain/zero/1.0/
+for the full legal text and limitations.
+
+The code that generates the fixture is covered by the repository MIT License.
+This data dedication does not cover the application or third-party dependencies.

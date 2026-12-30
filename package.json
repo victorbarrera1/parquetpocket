@@ -1,0 +1,24 @@
+{
+  "name": "parquet-pocket",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "test": "npm run test:core && node scripts/run-playwright.mjs",
+    "test:e2e": "node scripts/run-playwright.mjs",
+    "dataset": "node scripts/generate-data.mjs",
+    "bench": "node scripts/run-playwright.mjs --grep=\"profiles local CSV\"",
+    "test:core": "node --test tests/*.test.mjs",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@duckdb/duckdb-wasm": "1.32.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "vite": "^8.4.6"
+  },
+  "license": "MIT"
+}

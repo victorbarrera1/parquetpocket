@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.playwright/
+.pydeps*/
+__pycache__/
+*.py[cod]
+*.duckdb
+.pytest_cache/
+test-results/
+playwright-report/
